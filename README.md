@@ -37,6 +37,7 @@ Cab_Fare_Calculator/
 │       ├── exception/
 │       ├── main/
 │       ├── model/
+│       ├── test/
 │       └── service/
 │
 ├── README.md
